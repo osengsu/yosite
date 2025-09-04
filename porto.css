@@ -304,3 +304,39 @@ footer p {
   filter: blur(0);
   transform: translateY(0);
 }
+
+/* Responsive untuk HP */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    padding: 10px 20px;
+    gap: 10px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 24px;
+    white-space: normal;
+    border: none;
+    animation: none;
+  }
+
+  .card {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+
+  .skills-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
